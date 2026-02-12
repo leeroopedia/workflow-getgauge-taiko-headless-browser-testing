@@ -1,0 +1,7 @@
+node_modules/
+reports/*.png
+reports/*.gif
+reports/*.html
+.local-chromium/
+*.log
+.DS_Store

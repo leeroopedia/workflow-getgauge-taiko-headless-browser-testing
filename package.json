@@ -1,0 +1,27 @@
+{
+  "name": "workflow-getgauge-taiko-headless-browser-testing",
+  "version": "1.0.0",
+  "description": "Headless browser testing workflow using Taiko for CI/CD pipelines and containerized environments",
+  "main": "scripts/run-tests.js",
+  "scripts": {
+    "test": "node scripts/run-tests.js",
+    "test:single": "node scripts/run-single.js",
+    "test:docker": "TAIKO_BROWSER_ARGS='--no-sandbox,--disable-dev-shm-usage,--disable-gpu' node scripts/run-tests.js"
+  },
+  "keywords": [
+    "taiko",
+    "headless",
+    "browser-testing",
+    "automation",
+    "ci-cd",
+    "end-to-end"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "taiko": "^1.4.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
